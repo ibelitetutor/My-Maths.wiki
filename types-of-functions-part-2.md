@@ -1,0 +1,1 @@
+[http://ibelitetutor.com/blog/ib-maths-tutors-types-functionspart-3/](http://ibelitetutor.com/blog/ib-maths-tutors-types-functionspart-3/)
